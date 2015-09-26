@@ -3,6 +3,8 @@ What is a Class?
 What is An Object?
 What is the difference between Class and Object?
 What are Primitive and Non Primitive Data types?
+
+
 Class:
         A class is a blueprint or prototype defining the variables and methods common to all objects of a certain kind.
 Object: An object is a software bundle of variables and related methods. 
