@@ -32,12 +32,19 @@ The building blocks for all objects in Java are the primitive data types in the 
 Java includes the following eight primitive data types: 
 
 Int an integer number (32 bits) 
-Long an integer number (64 bits) 
-Short an integer number (16 bits) 
-Byte an integer number (8 bits) 
-Double a real number (64 bits) 
+
+Long an integer number (64 bits)
+ 
+Short an integer number (16 bits)
+ 
+Byte an integer number (8 bits)
+ 
+Double a real number (64 bits)
+ 
 Float a real number (32 bits) 
+
 Char a character (16 bits) 
+
 Boolean a Boolean (1 bit)
 
 Non Primitive data Types:
