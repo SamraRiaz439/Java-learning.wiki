@@ -33,7 +33,6 @@ public interface OperateCar {
    // An enum with values RIGHT, LEFT
 
    int turn(Direction direction,
-
             double radius,
 
             double startSpeed,
