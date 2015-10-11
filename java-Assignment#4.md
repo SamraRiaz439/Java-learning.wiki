@@ -38,7 +38,6 @@ public interface OperateCar {
             double endSpeed);
 
    int changeLanes(Direction direction,
-
                    double startSpeed,
                    double endSpeed);
 
