@@ -63,7 +63,6 @@ public class OperateBMW760i implements OperateCar {
     // for example:
 
     int signalTurn(Direction direction, boolean signalOn) {
-
        // code to turn BMW's LEFT turn indicator lights on
 
        // code to turn BMW's LEFT turn indicator lights off
@@ -72,8 +71,7 @@ public class OperateBMW760i implements OperateCar {
 
        // code to turn BMW's RIGHT turn indicator lights off
     }
+      // other members, as needed -- for example, helper classes not 
 
-    // other members, as needed -- for example, helper classes not 
-
-    // visible to clients of the interface
+     // visible to clients of the interface
 }
