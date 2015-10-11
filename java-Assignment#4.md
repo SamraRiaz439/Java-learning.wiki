@@ -57,6 +57,7 @@ int getRadarRear(double distanceToCar,
 Note that the method signatures have no braces and are terminated with a semicolon.
 To use an interface, you write a class that implements the interface. When an instantiable class implements an interface, it provides a method body for each of the methods declared in the interface. For Example:
 public class OperateBMW760i implements OperateCar {
+
      // the OperateCar method signatures, with implementation --
 
     // for example:
