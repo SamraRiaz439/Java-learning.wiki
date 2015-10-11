@@ -1,1 +1,1 @@
-Welcome to the OOP-java- wiki!
+Welcome to the Java!
